@@ -374,6 +374,27 @@
 .submit-btn:hover::before{left:100%}
 .submit-btn:hover{background:#a00000;box-shadow:0 5px 20px rgba(139,0,0,0.4);transform:translateY(-2px)}
 
+
+/* ============================================
+   LENIS SMOOTH SCROLL COMPATIBILITY
+   (replaces the removed lenis.css file)
+   ============================================ */
+html.lenis, html.lenis body {
+    height: auto;
+}
+.lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+    overflow: hidden;
+}
+.lenis.lenis-smooth iframe {
+    pointer-events: none;
+}
+
 /* Footer */
 footer{background:#050505;padding:4rem 5% 2rem;border-top:3px solid var(--blood-red);position:relative}
 .footer-content{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:3rem;margin-bottom:3rem}
