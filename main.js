@@ -1,3 +1,21 @@
+// ============================================
+// LENIS SMOOTH SCROLL (guarded: never breaks site if CDN fails)
+// ============================================
+let lenis = null;
+
+function initLenis() {
+    if (typeof Lenis === 'undefined') return; // CDN failed -> site still works
+    lenis = new Lenis({
+        duration: 1.2,
+        smoothWheel: true
+    });
+    function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+    }
+    requestAnimationFrame(raf);
+}
+
 // Gallery Data
 const galleryData = {
     trips: [
