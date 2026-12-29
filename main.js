@@ -1,3 +1,12 @@
+// LENIS SMOOTH SCROLLING
+
+const lenis = new Lenis({
+  autoRaf: true,
+  duration: 1.2,
+  smoothWheel: true
+});
+
+
 // Gallery Data
 const galleryData = {
     trips: [
